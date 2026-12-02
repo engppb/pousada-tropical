@@ -1,0 +1,28 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "chrome",
+      "request": "launch",
+      "name": "Site (Chrome) — Vite dev",
+      "url": "http://localhost:5173/index.html",
+      "webRoot": "${workspaceFolder}",
+      "sourceMaps": true
+    },
+    {
+      "type": "chrome",
+      "request": "launch",
+      "name": "Admin (Chrome) — Vite dev",
+      "url": "http://localhost:5173/admin.html",
+      "webRoot": "${workspaceFolder}",
+      "sourceMaps": true
+    },
+    {
+      "type": "msedge",
+      "request": "launch",
+      "name": "Site (Edge) — Vite dev",
+      "url": "http://localhost:5173/index.html",
+      "webRoot": "${workspaceFolder}"
+    }
+  ]
+}

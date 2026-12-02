@@ -1,0 +1,11 @@
+Coloque aqui o clipe original do hero (MP4/MOV, o mais alto que tiver).
+
+  src-video/hero-source.mp4
+
+Depois rode:
+
+  npm run reencode
+
+O script gera hero-1080.mp4, hero-720.mp4, hero-480.mp4 e os dois posters
+em public/assets/video/. O trecho usado é definido por -Seconds (padrão 8s)
+e o loop é montado por concatenação normal+reversa, sem emenda visível.

@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pousada Paraíso Tropical — Maragogi, AL</title>
+<meta name="description" content="Pousada boutique em Maragogi, Alagoas. Conforto, tranquilidade e hospitalidade à beira do paraíso." />
+
+<!-- Fontes: títulos serifados elegantes + corpo sem serifa -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Marcellus&family=Inter:wght@300;400;500;600;700&family=Lato:wght@300;400;700&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="./src/styles/site.css" />
+</head>
+<body>
+
+<!-- Barra de progresso de leitura -->
+<div id="progress" aria-hidden="true"></div>
+
+<!-- Cursor customizado (apenas ponteiro fino) -->
+<div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+<div class="cursor-ring" id="cursorRing" aria-hidden="true"></div>
+
+<!-- ============ PRELOADER CINEMATOGRÁFICO (CORTINA) ============ -->
+<div id="preloader" aria-hidden="true">
+  <div class="pre-curtain pre-left"></div>
+  <div class="pre-curtain pre-right"></div>
+  <div class="pre-center">
+    <div class="pre-name" id="preName"></div>
+    <div class="pre-line"></div>
+    <div class="pre-count"><span id="preCount">0</span>%</div>
+    <div class="pre-sub">Maragogi · Alagoas</div>
+  </div>
+</div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#top" class="brand" id="navBrand">
+      <span class="brand-mark">P</span>
+      <span class="brand-text">Pousada Paraíso</span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Navegação principal">
+      <a href="#sobre" class="link-line">A Pousada</a>
+      <a href="#acomodacoes" class="link-line">Acomodações</a>
+      <a href="#estrutura" class="link-line">Estrutura</a>
+      <a href="#experiencias" class="link-line">Experiências</a>
+      <a href="#galeria" class="link-line">Galeria</a>
+      <a href="#localizacao" class="link-line">Localização</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="#reservas" class="btn btn-solid magnetic" id="navReserve">Reservar</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Menu mobile -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="mobile-close" id="mobileClose" aria-label="Fechar menu">&times;</button>
+  <a href="#sobre">A Pousada</a>
+  <a href="#acomodacoes">Acomodações</a>
+  <a href="#estrutura">Estrutura</a>
+  <a href="#experiencias">Experiências</a>
+  <a href="#galeria">Galeria</a>
+  <a href="#localizacao">Localização</a>
+  <a href="#reservas">Reservar</a>
+</div>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="hero">
+  <div class="hero-media" id="heroMedia">
+    <img id="heroImg" src="" alt="Vista da pousada" fetchpriority="high" />
+    <video id="heroVideo" muted loop playsinline preload="none" disablepictureinpicture aria-hidden="true" tabindex="-1"></video>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span class="eyebrow hero-eyebrow" id="heroCity">Maragogi · Alagoas · Brasil</span>
+    <h1 class="hero-title" id="heroTitle"></h1>
+    <p class="hero-tagline" id="heroTagline"></p>
+    <p class="hero-desc" id="heroDesc"></p>
+    <div class="hero-actions">
+      <a href="#sobre" class="btn btn-outline magnetic" id="heroBtn1">Conheça a pousada</a>
+      <a href="#reservas" class="btn btn-solid magnetic" id="heroBtn2">Faça sua reserva</a>
+    </div>
+  </div>
+  <div class="scroll-indicator">
+    <span>Role</span>
+    <span class="bar"></span>
+  </div>
+</section>
+
+<!-- ============ MARQUEE EDITORIAL ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Maragogi</span><span>Piscinas Naturais</span><span>Pousada Boutique</span><span>Alagoas</span><span>Conforto</span><span>Hospitalidade</span><span>Paraíso Tropical</span>
+    <span>Maragogi</span><span>Piscinas Naturais</span><span>Pousada Boutique</span><span>Alagoas</span><span>Conforto</span><span>Hospitalidade</span><span>Paraíso Tropical</span>
+  </div>
+</div>
+
+<!-- ============ SOBRE ============ -->
+<section class="section" id="sobre">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-media reveal">
+        <div class="about-badge"><div><b id="badgeYears">12</b><small>Anos</small></div></div>
+        <div class="frame-main"><img id="aboutImgMain" src="" alt="Fachada da pousada" loading="lazy" /></div>
+        <div class="frame-float"><img id="aboutImgFloat" src="" alt="Detalhe da pousada" loading="lazy" /></div>
+      </div>
+      <div class="about-copy">
+        <span class="eyebrow reveal">Nossa história</span>
+        <h2 class="section-title reveal" id="aboutTitle">Um refúgio <em>à beira-mar</em></h2>
+        <p class="reveal" id="aboutText1"></p>
+        <p class="reveal" id="aboutText2"></p>
+        <ul class="about-feats reveal" id="aboutFeats"></ul>
+        <a href="#acomodacoes" class="btn btn-dark magnetic reveal">Descubra as acomodações</a>
+      </div>
+    </div>
+    <div class="about-stats" id="aboutStats">
+      <div class="stat reveal"><b data-count="12" data-suffix="">0</b><span>Anos de experiência</span></div>
+      <div class="stat reveal"><b data-count="24" data-suffix="">0</b><span>Quartos disponíveis</span></div>
+      <div class="stat reveal"><b data-count="8500" data-suffix="+">0</b><span>Hóspedes recebidos</span></div>
+      <div class="stat reveal"><b data-count="4.9" data-decimals="1" data-suffix="★">0</b><span>Avaliação média</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACOMODAÇÕES ============ -->
+<section class="section" id="acomodacoes">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow reveal">Onde ficar</span>
+        <h2 class="section-title reveal" style="margin-top:1rem">Acomodações <em>exclusivas</em></h2>
+      </div>
+      <p class="section-lead reveal">Cada suíte foi desenhada para acolher. Escolha o espaço que combine com o seu ritmo de descanso.</p>
+    </div>
+    <div class="rooms-grid" id="roomsGrid"></div>
+  </div>
+</section>
+
+<!-- ============ ESTRUTURA ============ -->
+<section class="section facilities" id="estrutura">
+  <div class="container">
+    <div class="section-head-center">
+      <span class="eyebrow reveal">Infraestrutura</span>
+      <h2 class="section-title reveal" style="margin-top:1rem">Tudo o que você <em>precisa</em></h2>
+      <p class="section-lead reveal">Comodidades pensadas para que sua única preocupação seja aproveitar o dia.</p>
+    </div>
+    <div class="fac-grid" id="facGrid"></div>
+  </div>
+</section>
+
+<!-- ============ EXPERIÊNCIAS ============ -->
+<section class="section" id="experiencias">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow reveal">O que fazer</span>
+        <h2 class="section-title reveal" style="margin-top:1rem">Experiências <em>inesquecíveis</em></h2>
+      </div>
+      <p class="section-lead reveal">Do mar cristalino às trilhas na mata, cada passeio é uma memória em construção.</p>
+    </div>
+    <div class="exp-grid" id="expGrid"></div>
+  </div>
+</section>
+
+<!-- ============ GALERIA ============ -->
+<section class="section gallery" id="galeria">
+  <div class="container">
+    <div class="section-head-center">
+      <span class="eyebrow reveal">Momentos</span>
+      <h2 class="section-title reveal" style="margin-top:1rem">Galeria <em>de imagens</em></h2>
+      <p class="section-lead reveal">Um olhar sobre os espaços, as cores e a luz que nos cercam.</p>
+    </div>
+    <div class="gallery-filters" id="galleryFilters"></div>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- ============ AVALIAÇÕES ============ -->
+<section class="section reviews" id="avaliacoes">
+  <div class="container">
+    <div class="rev-head">
+      <div>
+        <span class="eyebrow reveal">Depoimentos</span>
+        <h2 class="section-title reveal" style="margin-top:1rem">O que dizem <em>nossos hóspedes</em></h2>
+      </div>
+      <div class="rev-nav">
+        <button class="rev-arrow" id="revPrev" aria-label="Anterior"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <button class="rev-arrow" id="revNext" aria-label="Próximo"><svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></button>
+      </div>
+    </div>
+    <div class="rev-track" id="revTrack"></div>
+    <p class="rev-note">Depoimentos demonstrativos criados para apresentação do layout.</p>
+  </div>
+</section>
+
+<!-- ============ LOCALIZAÇÃO ============ -->
+<section class="section" id="localizacao">
+  <div class="container">
+    <div class="loc-grid">
+      <div class="loc-info">
+        <span class="eyebrow reveal">Onde estamos</span>
+        <h2 class="section-title reveal">No coração de <em>Maragogi</em></h2>
+        <address class="loc-address reveal" id="locAddress"></address>
+        <ul class="loc-list" id="locList"></ul>
+        <div class="loc-actions reveal">
+          <a class="btn btn-solid magnetic" id="locRoute" target="_blank" rel="noopener">Como chegar</a>
+          <a class="btn btn-dark magnetic" id="locMapBtn" target="_blank" rel="noopener">Abrir no Google Maps</a>
+        </div>
+      </div>
+      <div class="loc-map reveal"><iframe id="locMap" loading="lazy" title="Mapa da localização" allowfullscreen></iframe></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ RESERVAS ============ -->
+<section class="section booking" id="reservas">
+  <div class="container">
+    <div class="booking-grid">
+      <div class="booking-intro">
+        <span class="eyebrow">Reservas</span>
+        <h2 class="section-title">Reserve seu <em>refúgio</em></h2>
+        <p>Preencha o formulário e enviaremos sua solicitação direto pelo WhatsApp. Nossa equipe responde em poucos minutos.</p>
+        <div class="booking-contact" id="bookingContact"></div>
+      </div>
+      <form class="booking-form" id="bookingForm" novalidate>
+        <div class="form-grid">
+          <div class="form-field full">
+            <label for="bkName">Nome completo</label>
+            <input type="text" id="bkName" name="name" placeholder="Seu nome" required />
+            <span class="form-error">Informe seu nome.</span>
+          </div>
+          <div class="form-field">
+            <label for="bkPhone">Telefone / WhatsApp</label>
+            <input type="tel" id="bkPhone" name="phone" placeholder="(00) 00000-0000" required />
+            <span class="form-error">Informe um telefone válido.</span>
+          </div>
+          <div class="form-field">
+            <label for="bkEmail">E-mail</label>
+            <input type="email" id="bkEmail" name="email" placeholder="voce@email.com" required />
+            <span class="form-error">Informe um e-mail válido.</span>
+          </div>
+          <div class="form-field">
+            <label for="bkCheckin">Check-in</label>
+            <input type="date" id="bkCheckin" name="checkin" required />
+            <span class="form-error">Selecione a data de entrada.</span>
+          </div>
+          <div class="form-field">
+            <label for="bkCheckout">Check-out</label>
+            <input type="date" id="bkCheckout" name="checkout" required />
+            <span class="form-error">Check-out deve ser após o check-in.</span>
+          </div>
+          <div class="form-field">
+            <label for="bkAdults">Adultos</label>
+            <select id="bkAdults" name="adults">
+              <option value="1">1 adulto</option>
+              <option value="2" selected>2 adultos</option>
+              <option value="3">3 adultos</option>
+              <option value="4">4 adultos</option>
+              <option value="5">5+ adultos</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="bkKids">Crianças</label>
+            <select id="bkKids" name="kids">
+              <option value="0" selected>Sem crianças</option>
+              <option value="1">1 criança</option>
+              <option value="2">2 crianças</option>
+              <option value="3">3+ crianças</option>
+            </select>
+          </div>
+          <div class="form-field full">
+            <label for="bkRoom">Tipo de acomodação</label>
+            <select id="bkRoom" name="room"></select>
+          </div>
+          <div class="form-field full">
+            <label for="bkMsg">Mensagem adicional</label>
+            <textarea id="bkMsg" name="message" placeholder="Conte-nos sobre sua estadia, ocasião especial ou dúvidas..."></textarea>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-solid magnetic" style="background:var(--gold)">Solicitar reserva</button>
+        <p class="form-hint">Ao solicitar, você será direcionado ao WhatsApp com a mensagem pronta. A reserva é confirmada apenas pela nossa equipe.</p>
+        <div class="form-ok" id="formOk">Solicitação preparada! Abrimos o WhatsApp em uma nova aba para você enviar.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE FINAL ============ -->
+<div class="marquee marquee-alt" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Pôr do sol</span><span>Gastronomia</span><span>Passeios</span><span>Spa</span><span>Descanso</span><span>Mar turquesa</span><span>Maragogi</span>
+    <span>Pôr do sol</span><span>Gastronomia</span><span>Passeios</span><span>Spa</span><span>Descanso</span><span>Mar turquesa</span><span>Maragogi</span>
+  </div>
+</div>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand" id="footBrand"><span class="brand-mark">P</span><span class="brand-text">Pousada Paraíso</span></a>
+        <p id="footDesc"></p>
+        <div class="socials" id="footSocials"></div>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#sobre" class="link-line">A Pousada</a></li>
+          <li><a href="#acomodacoes" class="link-line">Acomodações</a></li>
+          <li><a href="#estrutura" class="link-line">Estrutura</a></li>
+          <li><a href="#experiencias" class="link-line">Experiências</a></li>
+          <li><a href="#galeria" class="link-line">Galeria</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Reservas</h4>
+        <ul>
+          <li><a href="#reservas" class="link-line">Solicitar reserva</a></li>
+          <li><a href="#localizacao" class="link-line">Localização</a></li>
+          <li><a href="#avaliacoes" class="link-line">Avaliações</a></li>
+          <li><a href="admin.html" class="link-line">Painel administrativo</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul class="footer-contact" id="footContact"></ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span id="footCopy">© 2026 Pousada Paraíso Tropical. Todos os direitos reservados.</span>
+      <a href="admin.html">Área administrativa</a>
+    </div>
+  </div>
+</footer>
+
+</main>
+
+<!-- WhatsApp flutuante -->
+<a class="wa-float" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.7.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.4.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.5-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.4s1.1 2.8 1.2 3c.1.2 2.1 3.2 5 4.5.7.3 1.2.5 1.7.6.7.2 1.3.2 1.8.1.6-.1 1.7-.7 1.9-1.4.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.4 1.3 4.9L2 22l5.3-1.4c1.4.8 3 1.2 4.7 1.2 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.1.8.8-3-.2-.3C4 14.9 3.5 13.5 3.5 12 3.5 7.3 7.3 3.5 12 3.5S20.5 7.3 20.5 12 16.7 20.2 12 20.2z"/></svg>
+</a>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualizador de imagens">
+  <span class="lb-count" id="lbCount"></span>
+  <button class="lb-close" id="lbClose" aria-label="Fechar">&times;</button>
+  <button class="lb-prev" id="lbPrev" aria-label="Anterior">&#8249;</button>
+  <img id="lbImg" src="" alt="" />
+  <button class="lb-next" id="lbNext" aria-label="Próximo">&#8250;</button>
+  <div class="lb-cap" id="lbCap"></div>
+</div>
+
+<script type="module" src="./src/js/site.js"></script>
+</body>
+</html>

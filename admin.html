@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Painel Administrativo — Pousada Paraíso Tropical</title>
+<meta name="robots" content="noindex,nofollow" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="./src/styles/admin.css" />
+</head>
+<body>
+
+<!-- ============================================================
+     TELA DE LOGIN
+     ============================================================ -->
+<div id="loginScreen">
+  <div class="login-card">
+    <div class="login-brand">
+      <div class="mark">P</div>
+      <h1>Painel Administrativo</h1>
+      <p>Paraíso Tropical</p>
+    </div>
+    <form id="loginForm" autocomplete="off">
+      <div class="login-field">
+        <label for="lgUser">Usuário</label>
+        <input type="text" id="lgUser" placeholder="admin" autocomplete="username" required />
+      </div>
+      <div class="login-field">
+        <label for="lgPass">Senha</label>
+        <input type="password" id="lgPass" placeholder="••••••••" autocomplete="current-password" required />
+      </div>
+      <button type="submit" class="login-btn">Entrar no painel</button>
+      <div class="login-err" id="loginErr"></div>
+    </form>
+    <p class="login-hint">Acesso demonstrativo — usuário <b>admin</b> · senha <b>admin123</b></p>
+    <a class="login-back" href="index.html">← Voltar ao site</a>
+  </div>
+</div>
+
+<!-- ============================================================
+     APLICAÇÃO
+     ============================================================ -->
+<div id="app">
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sb-brand">
+      <div class="mark">P</div>
+      <div><b>Paraíso Tropical</b><small>Admin</small></div>
+    </div>
+    <nav class="sb-nav" id="sbNav">
+      <button class="sb-item active" data-tab="dashboard"><span class="ic">▦</span> Dashboard</button>
+      <span class="sb-label">Conteúdo</span>
+      <button class="sb-item" data-tab="geral"><span class="ic">✎</span> Informações gerais</button>
+      <button class="sb-item" data-tab="acomodacoes"><span class="ic">🛏</span> Acomodações</button>
+      <button class="sb-item" data-tab="estrutura"><span class="ic">✦</span> Estrutura</button>
+      <button class="sb-item" data-tab="experiencias"><span class="ic">🧭</span> Experiências</button>
+      <button class="sb-item" data-tab="galeria"><span class="ic">▣</span> Galeria</button>
+      <button class="sb-item" data-tab="avaliacoes"><span class="ic">★</span> Avaliações</button>
+      <span class="sb-label">Configuração</span>
+      <button class="sb-item" data-tab="contato"><span class="ic">☎</span> Contato e redes</button>
+      <button class="sb-item" data-tab="aparencia"><span class="ic">◐</span> Aparência</button>
+    </nav>
+    <div class="sb-foot">
+      <button class="sb-item" id="btnPreview"><span class="ic">↗</span> Visualizar site</button>
+      <button class="sb-item" id="btnLogout"><span class="ic">⏻</span> Sair</button>
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <div class="main">
+    <header class="topbar">
+      <div>
+        <span class="crumb" id="crumb">Painel</span>
+        <h2 id="pageTitle">Dashboard</h2>
+      </div>
+      <div class="top-actions">
+        <button class="btn btn-ghost btn-sm" id="btnExport">↓ Exportar JSON</button>
+        <button class="btn btn-ghost btn-sm" id="btnImport">↑ Importar JSON</button>
+        <input type="file" id="importFile" accept="application/json,.json" hidden />
+        <button class="btn btn-ghost btn-sm" id="btnRestore">↺ Restaurar padrão</button>
+        <button class="btn btn-primary btn-sm" id="btnSaveTop">Salvar alterações</button>
+      </div>
+    </header>
+
+    <div class="content" id="content">
+
+      <!-- DASHBOARD -->
+      <section class="panel active" id="panel-dashboard">
+        <div class="stats" id="dashStats"></div>
+        <div class="card">
+          <div class="card-head">
+            <div><h3>Informações da pousada</h3><p>Resumo do conteúdo publicado no site.</p></div>
+            <button class="btn btn-gold btn-sm" data-goto="geral">Editar informações</button>
+          </div>
+          <div class="info-grid" id="dashInfo"></div>
+          <div class="quick-row">
+            <button class="btn btn-ghost btn-sm" data-goto="acomodacoes">Gerenciar acomodações</button>
+            <button class="btn btn-ghost btn-sm" data-goto="galeria">Gerenciar galeria</button>
+            <button class="btn btn-ghost btn-sm" data-goto="avaliacoes">Gerenciar avaliações</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- GERAL -->
+      <section class="panel" id="panel-geral"></section>
+
+      <!-- ACOMODAÇÕES -->
+      <section class="panel" id="panel-acomodacoes"></section>
+
+      <!-- ESTRUTURA -->
+      <section class="panel" id="panel-estrutura"></section>
+
+      <!-- EXPERIÊNCIAS -->
+      <section class="panel" id="panel-experiencias"></section>
+
+      <!-- GALERIA -->
+      <section class="panel" id="panel-galeria"></section>
+
+      <!-- AVALIAÇÕES -->
+      <section class="panel" id="panel-avaliacoes"></section>
+
+      <!-- CONTATO -->
+      <section class="panel" id="panel-contato"></section>
+
+      <!-- APARÊNCIA -->
+      <section class="panel" id="panel-aparencia"></section>
+
+    </div>
+  </div>
+</div>
+
+<div id="toast"><span class="dot"></span><span id="toastMsg"></span></div>
+
+<script type="module" src="./src/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "name": "pousada-paraiso-tropical",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Site institucional + painel administrativo da Pousada Paraíso Tropical (Maragogi, AL). Vite + GSAP, HTML/CSS/JS vanilla.",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "clean": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\"",
+    "reencode": "powershell -ExecutionPolicy Bypass -File scripts/encode-hero.ps1"
+  },
+  "dependencies": {
+    "gsap": "^3.12.5"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
